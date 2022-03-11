@@ -9,3 +9,18 @@ Voor dit project ga ik veel onderzoek doen naar bepaalde dingen zoals docker, da
 
 
 ## User stories
+
+## Story 1
+Als werknemer wil ik een account kunnen aanmaken, zodat ik daarmee op de applicatie kan om mijn taken te controleren.
+
+## Story 2
+Als Manager wil ik nieuwe taken kunnen toevoegen, Om zo opkomende werkzaamheden te koppelen aan werknemers.
+
+## Story 3
+Als werknemer wil ik kunnen aangeven dat ik een bepaalde taak heb voltooid zodat de manager kan zien dat ik deze de aangegeven taak heb voltooid.
+
+## Story 4
+Als werknemer wil ik een overzicht van alle taken zien waarbij aangemeld ben, zodat ik kan zien welke taken ik nog moet voltooien en welke ik al voltooid heb.
+
+## Story 5
+Als Manager wil ik een werknemer aan een taak kunnen toevoegen, zodat de werknemer weet welke taken hij nog moet doen.
