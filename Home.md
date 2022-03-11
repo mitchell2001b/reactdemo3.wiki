@@ -24,3 +24,10 @@ Als werknemer wil ik een overzicht van alle taken zien waarbij aangemeld ben, zo
 
 ## Story 5
 Als Manager wil ik een werknemer aan een taak kunnen toevoegen, zodat de werknemer weet welke taken hij nog moet doen.
+
+## Story 6
+Als werknemer wil ik bij een van mijn taken kunnen aangeven dat ik deze heb voltooid om zo de manager te laten weten dat deze taak is voltooid.
+
+## Story 7
+Als manager wil ik een taak kunnen verwijderen om te laten weten aan betreffende werknemers dat deze taak niet meer belangrijk is.
+
