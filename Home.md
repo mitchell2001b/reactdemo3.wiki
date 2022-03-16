@@ -38,11 +38,11 @@ Waarom SQL injection als onderwerp.
 Omdat je vrijwel bijna altijd als je een web based applicaties een database zult nodig hebben, Zijn SQL injections belangrijk om of zoveel mogelijk te voorkomen. Ook ga ik voor mijn individuele project waarschijnlijk een MySQL database gebruiken en daarom ben ik zelf ook graag benieuwd hoe en op welke manieren ik dit kan tegengaan en wat nou precies een sql injectie is.
 
 
-#Wat is een SQL injection precies?
+# Wat is een SQL injection precies?
 Een SQL injection is een soort beveiligingsprobleem dat kan voorkomen op websites of andere onlineapplicaties. Het maakt het mogelijk voor een gebruiker om queries die de applicatie naar de database maakt aan te passen. Door deze aanpassingen kan de gebruiker extra informatie ophalen die in principe niet voor een gewone gebruiker bedoeld is. Ook kan de gebruiker deze informatie veranderen of zelfs verwijderen. De impact van een succesvolle SQL-injectie zijn groot, zo kan een gebruiker ongeautoriseerde toegang krijgen tot gevoelige informatie zoals wachtwoorden en eventuele persoonlijke informatie van andere gebruikers.
 Ook kan een succesvolle injectie leiden tot grote datalekken die dan weer leiden tot mogelijke boetes van toezichthouders en reputatie schade voor het getroffen bedrijf/applicatie. Ook is het zelfs mogelijk voor de gebruiker die de injectie heeft uitgevoerd om een mogelijke achterdeur naar het systeem van het bedrijf krijgen die soms heel lang onopgemerkt kan blijven. 
 
-#Verschillende soorten SQL injections
+# Verschillende soorten SQL injections
 In-band SQL-injectie
 Een In-band SQL-injectie aanval is de eenvoudigste vorm van een injectie aanval. De gebruiker kan met hetzelfde communicatiekanaal de aanval uitvoeren en ook resultaten van de aanval ophalen.
 
