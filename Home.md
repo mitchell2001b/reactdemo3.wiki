@@ -72,6 +72,8 @@ Hoe kan je SQL-injecties tegengaan?
 •	User input valideren
 Je kunt injecties tegengaan door bijvoorbeeld validatie op user input te doen. Je maakt het bijvoorbeeld onmogelijk om maken om komma’s, punten, andere tekens en spaties etc in te voeren. 
 •	Prepared statement gebruiken. Met prepared statements stel je de query eigenlijk al vast (een soort template) waaraan je later nog parameters aan kan geven om deze vervolgens uit te voeren. Hieronder zie je een voorbeeld van een prepared statement in C#.
+![image](https://user-images.githubusercontent.com/79633852/158549819-5f637893-f726-4ed9-8f1a-d2513bcc1f8d.png)
+
  
 •	Je software bijhouden en eventueel updaten.
 
