@@ -31,6 +31,9 @@ Als werknemer wil ik bij een van mijn taken kunnen aangeven dat ik deze heb volt
 ## Story 7
 Als manager wil ik een taak kunnen verwijderen om te laten weten aan betreffende werknemers dat deze taak niet meer belangrijk is.
 
+## Story 8
+Als manager wil ik werknemers kunnen informeren/benaderen over eventuele belangrijke meldingen zodat, werknemers weten waar ze eventueel extra rekening mee moeten houden.
+
 ## Research report SQL injections
 
 Waarom SQL injection als onderwerp.
