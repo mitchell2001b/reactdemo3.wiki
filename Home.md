@@ -34,6 +34,9 @@ Als manager wil ik een taak kunnen verwijderen om te laten weten aan betreffende
 ## Story 8
 Als manager wil ik werknemers kunnen informeren/benaderen over eventuele belangrijke meldingen zodat, werknemers weten waar ze eventueel extra rekening mee moeten houden.
 
+## Story 9
+Als manager wil ik een overzicht van alle taken kunnen zien en deze kunnen filteren zodat, ik kan zien welke taken al voltooid zijn en welke niet.
+
 ## Research report SQL injections
 
 Waarom SQL injection als onderwerp.
