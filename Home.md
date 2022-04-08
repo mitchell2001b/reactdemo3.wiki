@@ -7,6 +7,13 @@ Deze applicatie is bedoeld voor manager en werknemers van een autogarage. Manage
 
 Voor dit project ga ik veel onderzoek doen naar bepaalde dingen zoals docker, database injecties en java. Dit vooral, omdat ik zelf wil weten hoe deze dingen werken en soms is het ook nodig om aan bepaalde leeruitkomsten te houden.
 
+## Other content
+
+- [Diagrammen](https://github.com/mitchell2001b/reactdemo3/blob/master/Diagrammen.md)
+- [User stories](https://github.com/mitchell2001b/reactdemo3/blob/master/User%20stories.md)
+-[Trello Bord](https://trello.com/b/4e6bW4Zm/individueel-semester-3)
+
+
 
 ## User stories
 
