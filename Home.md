@@ -13,7 +13,7 @@ Voor dit project ga ik veel onderzoek doen naar bepaalde dingen zoals docker, da
 - [User stories](https://github.com/mitchell2001b/reactdemo3/blob/master/User%20stories.md)
 - [Trello Bord](https://trello.com/b/4e6bW4Zm/individueel-semester-3)
 - [Back-end](https://github.com/mitchell2001b/semester3project)
-- [Leeruitkomsten](https://github.com/mitchell2001b/semester3project)
+- [Leeruitkomsten](https://github.com/mitchell2001b/reactdemo3/blob/master/Leeruitkomsten.md)
 
 
 
