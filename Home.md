@@ -14,7 +14,7 @@ Voor dit project ga ik veel onderzoek doen naar bepaalde dingen zoals docker, da
 - [Trello Bord](https://trello.com/b/4e6bW4Zm/individueel-semester-3)
 - [Back-end](https://github.com/mitchell2001b/semester3project)
 - [Leeruitkomsten](https://github.com/mitchell2001b/reactdemo3/blob/master/Leeruitkomsten.md)
-- [Research report security] (https://github.com/mitchell2001b/reactdemo3/blob/master/Research%20Reports.md)
+- [Research report security](https://github.com/mitchell2001b/reactdemo3/blob/master/Research%20Reports.md)
 
 
 
