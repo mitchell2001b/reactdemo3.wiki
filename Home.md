@@ -16,7 +16,7 @@ Voor dit project ga ik veel onderzoek doen naar bepaalde dingen zoals docker, da
 - [Leeruitkomsten ip](https://github.com/mitchell2001b/reactdemo3/blob/master/Leeruitkomsten.md)
 - [Leeruitkomsten gp](https://github.com/mitchell2001b/reactdemo3/blob/master/leeruitkomstenGP.md)
 - [Research report security](https://github.com/mitchell2001b/reactdemo3/blob/master/Research%20Reports.md)
-- [Research report wat moet je testen?](https://github.com/mitchell2001b/reactdemo3/blob/master/test%20research%20report.md)
+- [Research report automatic tests](https://github.com/mitchell2001b/reactdemo3/blob/master/test%20research%20report.md)
 
 
 
